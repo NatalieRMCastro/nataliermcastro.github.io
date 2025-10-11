@@ -4,6 +4,7 @@ title: "Place in America: Your Death Sentence"
 categories: projects
 published: true
 in_feed: true
+keywords: United States, life expectancy, income, inequality, computational analysis, news, journalism
 ---
 
 In the United States of America our average life expectancy is 75 years old — and [it’s declining]("https://www.npr.org/sections/health-shots/2022/12/22/1144864971/american-life-expectancy-is-now-at-its-lowest-in-nearly-two-decades"). If you aren’t familiar with the term, it summarizes the average number of years lived at birth. It is not affected by age structures because it is based on the set of age-specific death rates for the particular year.
