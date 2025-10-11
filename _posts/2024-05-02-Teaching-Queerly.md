@@ -4,6 +4,7 @@ title: "Teaching Queerly: A Zine of Practice"
 categories: projects
 published: true
 in_feed: true
+keywords: pedagogy, education, zine, LGBTQ, queer
 ---
 Teaching Queerly: A Zine of Practice is a pedagogy primer intended to support an educator in developing ways of being and understanding about their classroom space.
  <section>
