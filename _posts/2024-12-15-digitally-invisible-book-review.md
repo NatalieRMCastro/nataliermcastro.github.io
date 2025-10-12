@@ -4,6 +4,7 @@ title: "A Book Review of 'Digitally Invisible: How The Internet is Creating the 
 categories: projects
 published: true
 in_feed: true
+keywords: book review, digital divide, nicol turner lee, digitally invisible, HCI, internet, United States
 ---
 Authored by Dr. Nicol Turner Lee, *Digitally Invisible: How the Internet is Creating the New Underclass*, tells the stories of many Americans marginalized by race, place, and space. Her definition of the new underclass focuses on those who have been systemically marginalized through the transition into a digital economy and society. This book review positions her work in the 2024 election cycle, and the broader implications for policy and access.
 
