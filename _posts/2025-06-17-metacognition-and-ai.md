@@ -4,6 +4,7 @@ title: "Metacognition and Artificial Intelligence: An Introductory Literature Re
 categories: projects
 published: true
 in_feed: true
+keywords: higher education, artificial intelligence, metacognition, motivation, assignments, literature review
 ---
 
 For my role at the Division of Continuing Education and Online Credit, I prepared an introductory literature and resource review for the overlap and cognitive possibilities of metacognition and artificial intelligence!
