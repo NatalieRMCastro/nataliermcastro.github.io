@@ -4,6 +4,7 @@ title: "Selecting A Generative AI Tool For Mixed-Methods Coding"
 categories: projects
 published: true
 in_feed: true
+keywords: generative AI, artificial intelligence, documentation, AI, research
 ---
 For my MS thesis work, I have decided to employ Generative-AI to develop a new ways to provided data engagement that is readable and easily accessible. 
 <section>
