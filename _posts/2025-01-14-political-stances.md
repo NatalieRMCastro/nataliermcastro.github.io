@@ -4,6 +4,7 @@ title: "Defining Political Stances with Text Data"
 categories: projects
 published: true
 in_feed: true
+keywords: partisan opinions, United States, climate change, media, politics, support vector machines, decision trees, neural networks, naive bayes, association rule mining, latent dirichlet allocation, python
 ---
 This page houses the current work for my text mining course (Spring 2025), where I will be collecting data to represent partisian view points about climate change through policy and media coverage. 
 
