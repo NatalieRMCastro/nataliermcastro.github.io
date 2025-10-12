@@ -4,6 +4,7 @@ title: "Text As Data: Method Primer"
 categories: projects
 published: true
 in_feed: true
+keywords: python, tutorial, natural language processing, NLP, text as data
 ---
 This repository holds the Gists and the Notebook Tutorials for a variety of NLP methods. I created these tutorials and Gists for my MS independnet study based on the textbook Text As Data by Justin Grimmer, Margaret Roberts, and Brandon Stewart.
 
