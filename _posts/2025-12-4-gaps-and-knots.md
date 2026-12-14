@@ -13,4 +13,3 @@ excerpt: "For a course project, I became interested in how the socio-technical g
   style="display: block; width: 100%; height: auto; margin-bottom: 1rem;"
 >
 
-Write your project paragraph here.
