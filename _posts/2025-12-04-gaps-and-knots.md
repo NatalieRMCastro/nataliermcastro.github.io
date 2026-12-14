@@ -9,7 +9,8 @@ excerpt: "For a course project, I became interested in how the socio-technical g
 <style>
 img[src$="/neu-hci-powerpoint.jpeg"] {
   display: block;
-  width: auto;
+  width: 100%;
+  object-fit: contain;
   height: auto;
   max-width: 100%;
   max-height: 65vh;
