@@ -7,32 +7,5 @@ in_feed: false
 <!-- Three -->
 <section id="three">
 	<p>Feel free to reach out about any of my projects, sociology, or anything in information science, I'd love to chat!</p>
-	<div class="row">
-		<div class="col-8 col-12-small">
-			<form method="post" action="#">
-				<div class="row gtr-uniform gtr-50">
-					<div class="col-6 col-12-xsmall"><input type="text" name="name" id="name" placeholder="Name" /></div>
-					<div class="col-6 col-12-xsmall"><input type="email" name="email" id="email" placeholder="Email" /></div>
-					<div class="col-12"><textarea name="message" id="message" placeholder="Message" rows="4"></textarea></div>
-				</div>
-			</form>
-			<ul class="actions">
-				<li><input type="submit" value="send message" /></li>
-			</ul>
-		</div>
-		<div class="col-4 col-12-small">
-			<ul class="labeled-icons">
-				<li>
-					<h3 class="icon fa-home"><span class="label">Affiliated with </span></h3>
-					Colorado Laboratory for Users, Media, and Networks<br />
-					advised by Dr. Brian Keegan
-				</li>
-			
-				<li>
-					<h3 class="icon fa-envelope-o"><span class="label">Email</span></h3>
-					<a href="mailto:naca4005@colorado.edu">natalie.castro@colorado.edu</a>
-				</li>
-			</ul>
-		</div>
-	</div>
+	<iframe width="640px" height="480px" src="https://forms.cloud.microsoft/Pages/ResponsePage.aspx?id=gcLuqKOqrk2sm5o5i5IV5zmmUowBlk1NmUu99vu8FTpUMzZKMlNYMTJHQTZTN0NLT1ZRR0pVMVFEVy4u&embed=true" frameborder="0" marginwidth="0" marginheight="0" style="border: none; max-width:100%; max-height:100vh" allowfullscreen webkitallowfullscreen mozallowfullscreen msallowfullscreen> </iframe>
 </section>
